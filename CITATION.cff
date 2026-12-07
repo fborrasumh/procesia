@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si usas ProcesIA, cítala así."
+type: software
+title: "ProcesIA"
+abstract: "Convierte un proceso de oficina en una app propia de un solo fichero: la IA propone las reglas y los casos de prueba y escribe el código; el código lo prueba en un espacio aislado. La app descargada funciona sin IA y sin internet."
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+    affiliation: "Universidad Miguel Hernández de Elche"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+url: "https://fborrasumh.github.io/procesia/"
+repository-code: "https://github.com/fborrasumh/procesia"
+keywords: ["automatización de procesos", "pymes", "inteligencia artificial", "PymIA"]
