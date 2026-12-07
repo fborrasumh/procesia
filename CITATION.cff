@@ -8,6 +8,7 @@ authors:
     given-names: "Fernando"
     orcid: "https://orcid.org/0000-0002-5519-4573"
     affiliation: "Universidad Miguel Hernández de Elche"
+doi: "10.5281/zenodo.24949851"
 version: "1.0.0"
 date-released: "2026-12-07"
 license: MIT

@@ -4,6 +4,8 @@ Convierte un proceso de oficina en una app propia, probada y sin IA al usarla. A
 
 **Usar la app:** https://fborrasumh.github.io/procesia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24949851.svg)](https://doi.org/10.5281/zenodo.24949851)
+
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL).
 
 ## Qué hace
@@ -33,3 +35,10 @@ Se guarda en el navegador: el proceso, las tablas de muestra, la ficha, el códi
 ## Autoría
 
 Fernando Borrás Rocher (Universidad Miguel Hernández de Elche) · ORCID [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573) · Licencia MIT
+
+
+## Cómo citar
+
+Borrás Rocher, F. (2026). *ProcesIA* (versión 1.0.0) [Software]. Universidad Miguel Hernández de Elche. https://doi.org/10.5281/zenodo.24949851
+
+El DOI es el de concepto: apunta siempre a la última versión.
